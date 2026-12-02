@@ -1,0 +1,15 @@
+1.palavra "id" estava em maiusculo
+
+2.não consta "asynic" antes de fuction
+
+3. falta da "!" na condição if
+
+4. falta "(erro)" no catch
+
+5. titulo deveria ser title 
+
+6.falta "()" apos json
+
+7.o arquivo index.html não contem os links para js e CSS 
+
+8. não consta "await" depois das variaveis const declaradas
